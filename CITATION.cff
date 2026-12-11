@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Plaque Reviewer"
+abstract: >-
+  A local web application for reviewing and correcting automated detection of
+  Thioflavin-S stained amyloid plaques in dual-channel (520 nm / 580 nm)
+  multiphoton images, with versioned corrections, exports and a cohort
+  sensitivity view.
+type: software
+authors:
+  - given-names: Zisis
+    family-names: Kolympiotis
+version: "2.2.0"
+license: MIT
+repository-code: "https://github.com/zisisklb23-ctrl/plaque-reviewer"
+url: "https://github.com/zisisklb23-ctrl/plaque-reviewer"

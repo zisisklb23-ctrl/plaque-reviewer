@@ -1,0 +1,16 @@
+# Pinned to the versions the results were validated on. pyproject.toml carries the
+# same pins; change both together and re-run the tests.
+fastapi==0.128.8
+uvicorn==0.39.0
+pydantic==2.13.4
+python-multipart==0.0.20
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-image==0.24.0
+scikit-learn==1.6.1
+joblib==1.5.3
+tifffile==2024.8.30
+imagecodecs==2024.12.30
+pillow==11.3.0
+matplotlib==3.9.4

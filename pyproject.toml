@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plaque-reviewer"
+version = "2.2.0"
+description = "Local web app to review and correct automated Thioflavin-S amyloid plaque detection in dual-channel multiphoton images."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Zisis Kolympiotis"}]
+requires-python = ">=3.9,<3.13"
+# Pinned to the versions the results were validated on (see README, Requirements).
+dependencies = [
+    "fastapi==0.128.8",
+    "uvicorn==0.39.0",
+    "pydantic==2.13.4",
+    "python-multipart==0.0.20",
+    "numpy==2.0.2",
+    "pandas==2.3.3",
+    "scipy==1.13.1",
+    "scikit-image==0.24.0",
+    "scikit-learn==1.6.1",
+    "joblib==1.5.3",
+    "tifffile==2024.8.30",
+    "imagecodecs==2024.12.30",
+    "pillow==11.3.0",
+    "matplotlib==3.9.4",
+]
+
+[project.urls]
+Repository = "https://github.com/zisisklb23-ctrl/plaque-reviewer"
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.4.2",
+    "httpx==0.28.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["plaque_reviewer*"]
+exclude = ["plaque_reviewer.tests*"]
+
+[tool.setuptools.package-data]
+"plaque_reviewer.app" = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["plaque_reviewer/tests"]
+pythonpath = ["."]
